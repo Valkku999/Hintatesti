@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-04T06:51:30Z",
+  "last_updated": "2026-12-05T06:47:42Z",
   "products": [
     {
       "id": "bilt-hamber-touch-less-5l",
@@ -12,7 +12,7 @@
           "url": "https://www.autodude.fi/fi/tuote/esipesuaine_bilt_hamber_touch_less_v2",
           "current_price": 48.9,
           "original_price": null,
-          "last_checked": "2026-12-04T06:51:30Z",
+          "last_checked": "2026-12-05T06:47:42Z",
           "error": null,
           "history": [
             {
@@ -57,6 +57,11 @@
             },
             {
               "date": "2026-12-04",
+              "price": 48.9,
+              "original_price": null
+            },
+            {
+              "date": "2026-12-05",
               "price": 48.9,
               "original_price": null
             }
@@ -67,7 +72,7 @@
           "url": "https://www.autonhoitokauppa.fi/bilt-hamber-touch-less-5-l",
           "current_price": 49.9,
           "original_price": null,
-          "last_checked": "2026-12-04T06:51:30Z",
+          "last_checked": "2026-12-05T06:47:42Z",
           "error": null,
           "history": [
             {
@@ -112,6 +117,11 @@
             },
             {
               "date": "2026-12-04",
+              "price": 49.9,
+              "original_price": null
+            },
+            {
+              "date": "2026-12-05",
               "price": 49.9,
               "original_price": null
             }
@@ -130,7 +140,7 @@
           "url": "https://www.autodude.fi/fi/tuote/autoshampoo_bilt_hamber_auto_wash/HS5999-5718?gad_source=1&gad_campaignid=21860150135&gbraid=0AAAAA-ZvmwhXsIPq3wYsT-fD8tEs4C79T&gclid=CjwKCAiAzp_YBhAJEiwASf8kHfUchwtBa5NnA9AXSQXXXhyYxGYm6h1KUv8_rKKuGMmZKkfHNt9UExoClHkQAvD_BwE",
           "current_price": 45.9,
           "original_price": null,
-          "last_checked": "2026-12-04T06:51:30Z",
+          "last_checked": "2026-12-05T06:47:42Z",
           "error": null,
           "history": [
             {
@@ -177,6 +187,11 @@
               "date": "2026-12-04",
               "price": 45.9,
               "original_price": null
+            },
+            {
+              "date": "2026-12-05",
+              "price": 45.9,
+              "original_price": null
             }
           ]
         },
@@ -185,7 +200,7 @@
           "url": "https://www.autonhoitokauppa.fi/bilt-hamber-auto-wash-1-l",
           "current_price": 46.9,
           "original_price": null,
-          "last_checked": "2026-12-04T06:51:30Z",
+          "last_checked": "2026-12-05T06:47:42Z",
           "error": null,
           "history": [
             {
@@ -195,6 +210,11 @@
             },
             {
               "date": "2026-12-04",
+              "price": 46.9,
+              "original_price": null
+            },
+            {
+              "date": "2026-12-05",
               "price": 46.9,
               "original_price": null
             }
